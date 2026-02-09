@@ -3,34 +3,60 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Intelligence Resume Interface</title>
+    <title>Professional Analysis System</title>
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+    <div class="scanlines"></div>
     <div class="container">
+        <!-- Classification Header -->
+        <div class="classification-bar top">
+            <span class="classification-text">[ PROFESSIONAL ANALYSIS SYSTEM ]</span>
+            <span class="classification-level">CLASSIFICATION: PUBLIC EVALUATION</span>
+            <span class="classification-text">[ PROFESSIONAL ANALYSIS SYSTEM ]</span>
+        </div>
+
+        <!-- Status Bar -->
         <header class="header">
             <div class="header-content">
-                <h1 class="title">INTELLIGENCE RESUME INTERFACE</h1>
-                <div class="status-bar">
+                <div class="system-info">
+                    <span class="system-label">TERMINAL_ID:</span>
+                    <span class="system-value" id="terminal-id">PAS-2024-ALX</span>
+                    <span class="separator">|</span>
+                    <span class="system-label">SESSION:</span>
+                    <span class="system-value" id="session-id">ACTIVE</span>
+                    <span class="separator">|</span>
+                    <span class="system-label">STATUS:</span>
                     <span class="status-indicator">●</span>
-                    <span class="status-text">SYSTEM ACTIVE</span>
-                    <span class="timestamp" id="timestamp"></span>
+                    <span class="system-value status-text">ONLINE</span>
+                </div>
+                <div class="timestamp-container">
+                    <span class="system-label">TIMESTAMP:</span>
+                    <span class="system-value" id="timestamp">--</span>
                 </div>
             </div>
         </header>
 
+        <!-- Main Content -->
         <main class="main-content">
+            <!-- Mode Selector -->
             <div class="mode-selector">
-                <button class="mode-btn active" data-mode="overview">OVERVIEW</button>
-                <button class="mode-btn" data-mode="query">QUERY</button>
-                <button class="mode-btn" data-mode="deep-dive">DEEP DIVE</button>
+                <button class="mode-btn active" data-mode="overview">
+                    <span class="btn-icon">[</span> OVERVIEW <span class="btn-icon">]</span>
+                </button>
+                <button class="mode-btn" data-mode="query">
+                    <span class="btn-icon">[</span> QUERY <span class="btn-icon">]</span>
+                </button>
+                <button class="mode-btn" data-mode="deep-dive">
+                    <span class="btn-icon">[</span> DEEP DIVE <span class="btn-icon">]</span>
+                </button>
             </div>
 
             <div class="content-area">
                 <!-- Overview Mode -->
                 <div class="mode-content active" id="overview-mode">
-                    <div class="overview-grid" id="overview-content">
-                        <div class="loading">INITIALIZING SYSTEM...</div>
+                    <div class="terminal-output" id="overview-content">
+                        <div class="loading-line">[ SYSTEM INITIALIZING... ]</div>
                     </div>
                 </div>
 
@@ -38,8 +64,10 @@
                 <div class="mode-content" id="query-mode">
                     <div class="query-interface">
                         <div class="query-help">
-                            <h3>AVAILABLE QUERIES</h3>
-                            <div class="command-list">
+                            <div class="help-header">
+                                <span class="bracket">[</span> AVAILABLE QUERIES <span class="bracket">]</span>
+                            </div>
+                            <div class="command-grid">
                                 <span class="command">skills</span>
                                 <span class="command">cloud</span>
                                 <span class="command">ai</span>
@@ -54,11 +82,14 @@
                             </div>
                         </div>
                         <div class="query-input-container">
-                            <span class="prompt">></span>
-                            <input type="text" id="query-input" class="query-input" placeholder="Enter query..." autocomplete="off">
+                            <span class="prompt">QUERY></span>
+                            <input type="text" id="query-input" class="query-input" placeholder="Enter query..." autocomplete="off" spellcheck="false">
+                            <span class="cursor-blink">_</span>
                         </div>
                         <div class="query-output" id="query-output">
-                            <div class="output-placeholder">Enter a query to begin analysis...</div>
+                            <div class="output-placeholder">
+                                <span class="bracket">[</span> AWAITING QUERY INPUT <span class="bracket">]</span>
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -66,18 +97,36 @@
                 <!-- Deep Dive Mode -->
                 <div class="mode-content" id="deep-dive-mode">
                     <div class="deep-dive-container" id="deep-dive-content">
-                        <div class="loading">LOADING COMPREHENSIVE DATA...</div>
+                        <div class="loading-line">[ LOADING COMPREHENSIVE DATA... ]</div>
                     </div>
                 </div>
             </div>
         </main>
 
+        <!-- Footer -->
         <footer class="footer">
             <div class="footer-content">
-                <a href="#" id="pdf-link" class="pdf-link">DOWNLOAD PDF RESUME</a>
-                <span class="version">v1.0.0</span>
+                <div class="footer-left">
+                    <span class="system-label">EXTERNAL_REF:</span>
+                    <a href="#" id="pdf-link" class="footer-link">RESUME_PDF</a>
+                    <span class="separator">|</span>
+                    <a href="#" class="footer-link">PORTFOLIO</a>
+                    <span class="separator">|</span>
+                    <a href="#" class="footer-link">CONTACT</a>
+                </div>
+                <div class="footer-right">
+                    <span class="system-label">VERSION:</span>
+                    <span class="system-value">2.4.1-BETA</span>
+                </div>
             </div>
         </footer>
+
+        <!-- Classification Footer -->
+        <div class="classification-bar bottom">
+            <span class="classification-text">[ CANDIDATE EVALUATION TERMINAL ]</span>
+            <span class="classification-id">SUBJECT: RIVERA_ALEX_2024</span>
+            <span class="classification-text">[ CANDIDATE EVALUATION TERMINAL ]</span>
+        </div>
     </div>
 
     <script src="app.js"></script>
