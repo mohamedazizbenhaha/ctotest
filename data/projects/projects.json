@@ -1,0 +1,101 @@
+{
+  "summary": "Portfolio of high-impact projects demonstrating technical depth, architectural design skills, and ability to deliver measurable business outcomes.",
+  "items": [
+    {
+      "name": "Enterprise Analytics Platform",
+      "summary": "Real-time analytics and reporting platform for B2B customers with customizable dashboards and data visualization.",
+      "impact": "Enabled data-driven decision making for 500+ enterprise clients, generating $2M in annual recurring revenue.",
+      "technologies": [
+        "React",
+        "TypeScript",
+        "Node.js",
+        "PostgreSQL",
+        "Redis",
+        "Elasticsearch",
+        "AWS Lambda"
+      ],
+      "metrics": [
+        "Processes 10M+ events per day",
+        "Sub-second query response time for 95% of queries",
+        "99.9% uptime SLA",
+        "50+ custom dashboard templates"
+      ]
+    },
+    {
+      "name": "Microservices Migration",
+      "summary": "Led migration of legacy monolithic application to event-driven microservices architecture.",
+      "impact": "Improved system scalability, reduced deployment risk, and enabled faster feature delivery with independent service deployments.",
+      "technologies": [
+        "Node.js",
+        "Docker",
+        "Kubernetes",
+        "RabbitMQ",
+        "PostgreSQL",
+        "MongoDB",
+        "AWS EKS"
+      ],
+      "metrics": [
+        "Reduced deployment time from 2 hours to 15 minutes",
+        "Improved system availability to 99.95%",
+        "Enabled parallel development across 4 teams",
+        "Decreased infrastructure costs by 40%"
+      ]
+    },
+    {
+      "name": "API Gateway & Rate Limiting System",
+      "summary": "Built centralized API gateway with intelligent rate limiting, caching, and request routing for multi-tenant SaaS platform.",
+      "impact": "Prevented abuse, improved API performance, and enabled granular access control for different customer tiers.",
+      "technologies": [
+        "Go",
+        "Redis",
+        "NGINX",
+        "Prometheus",
+        "Grafana",
+        "Docker"
+      ],
+      "metrics": [
+        "Handles 100K+ requests per second",
+        "Reduced API response time by 40% through caching",
+        "Prevented 10K+ abuse attempts per day",
+        "99.99% uptime since launch"
+      ]
+    },
+    {
+      "name": "Automated Testing & CI/CD Pipeline",
+      "summary": "Designed and implemented comprehensive automated testing framework and continuous deployment pipeline.",
+      "impact": "Reduced bugs in production, accelerated release cycles, and improved developer productivity.",
+      "technologies": [
+        "Jest",
+        "Cypress",
+        "GitHub Actions",
+        "Docker",
+        "Terraform",
+        "AWS"
+      ],
+      "metrics": [
+        "Increased code coverage from 45% to 85%",
+        "Reduced deployment time from 2 hours to 20 minutes",
+        "Automated 95% of manual QA tasks",
+        "Decreased production incidents by 60%"
+      ]
+    },
+    {
+      "name": "Real-time Collaboration Features",
+      "summary": "Implemented real-time collaborative editing and presence system similar to Google Docs.",
+      "impact": "Increased user engagement by 40% and enabled new use cases for team collaboration.",
+      "technologies": [
+        "React",
+        "WebSockets",
+        "Operational Transform",
+        "Redis Pub/Sub",
+        "Node.js"
+      ],
+      "metrics": [
+        "Supports 50+ concurrent editors per document",
+        "Sub-100ms conflict resolution",
+        "99.5% message delivery success rate",
+        "Used by 10K+ daily active users"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "summary": "Progressive career trajectory with increasing technical leadership responsibilities. Demonstrated expertise in architecting scalable systems, leading cross-functional teams, and delivering high-impact products.",
+  "totalYears": 8,
+  "positions": [
+    {
+      "title": "Senior Software Engineer & Technical Lead",
+      "company": "TechCorp Inc.",
+      "location": "San Francisco, CA",
+      "period": "2021 - Present",
+      "summary": "Leading a team of 6 engineers building a next-generation SaaS platform serving 100K+ users. Responsible for technical architecture, code quality, and team mentorship.",
+      "achievements": [
+        "Architected microservices platform that reduced deployment time by 70% and improved system reliability to 99.9% uptime",
+        "Led migration from monolith to microservices architecture, serving 10M+ API requests daily",
+        "Implemented automated testing pipeline that increased code coverage from 45% to 85%",
+        "Mentored 3 junior engineers to mid-level positions through code reviews and pair programming",
+        "Reduced cloud infrastructure costs by 40% through optimization and right-sizing"
+      ],
+      "technologies": [
+        "React",
+        "Node.js",
+        "PostgreSQL",
+        "AWS",
+        "Docker",
+        "Kubernetes",
+        "TypeScript"
+      ]
+    },
+    {
+      "title": "Full Stack Software Engineer",
+      "company": "InnovateLabs",
+      "location": "San Francisco, CA",
+      "period": "2018 - 2021",
+      "summary": "Developed and maintained multiple customer-facing web applications with focus on performance and user experience. Collaborated with product and design teams to deliver features.",
+      "achievements": [
+        "Built real-time analytics dashboard processing 1M+ events per day using React and WebSockets",
+        "Improved application load time by 60% through code splitting and lazy loading optimization",
+        "Developed RESTful and GraphQL APIs serving 50K+ daily active users",
+        "Implemented OAuth2 authentication system supporting multiple SSO providers",
+        "Contributed to open-source projects including bug fixes and feature enhancements"
+      ],
+      "technologies": [
+        "React",
+        "Vue.js",
+        "Node.js",
+        "MongoDB",
+        "Redis",
+        "AWS",
+        "JavaScript"
+      ]
+    },
+    {
+      "title": "Software Engineer",
+      "company": "StartupXYZ",
+      "location": "San Jose, CA",
+      "period": "2016 - 2018",
+      "summary": "Joined early-stage startup as 5th engineering hire. Built core platform features and established engineering best practices.",
+      "achievements": [
+        "Developed MVP that helped secure $5M Series A funding",
+        "Built responsive web application from scratch using React and Django",
+        "Implemented automated deployment pipeline using Jenkins and Docker",
+        "Established code review process and testing standards for growing engineering team",
+        "Participated in on-call rotation and reduced mean time to recovery by 50%"
+      ],
+      "technologies": [
+        "Python",
+        "Django",
+        "React",
+        "PostgreSQL",
+        "Docker",
+        "AWS"
+      ]
+    }
+  ]
+}

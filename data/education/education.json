@@ -1,0 +1,21 @@
+{
+  "summary": "Strong academic foundation in Computer Science with focus on algorithms, distributed systems, and software engineering principles. Complemented by continuous professional development through certifications and self-directed learning.",
+  "items": [
+    {
+      "degree": "Bachelor of Science in Computer Science",
+      "institution": "University of California, Berkeley",
+      "period": "2012 - 2016",
+      "gpa": "3.8/4.0",
+      "honors": [
+        "Dean's List (6 semesters)",
+        "CS Department Honors",
+        "ACM Programming Competition Finalist"
+      ]
+    }
+  ],
+  "certifications": [
+    "AWS Certified Solutions Architect - Associate (2022)",
+    "Certified Kubernetes Application Developer (CKAD) (2021)",
+    "MongoDB Certified Developer (2020)"
+  ]
+}

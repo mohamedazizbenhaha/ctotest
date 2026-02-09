@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Intelligence Resume Interface</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="header-content">
+                <h1 class="title">INTELLIGENCE RESUME INTERFACE</h1>
+                <div class="status-bar">
+                    <span class="status-indicator">●</span>
+                    <span class="status-text">SYSTEM ACTIVE</span>
+                    <span class="timestamp" id="timestamp"></span>
+                </div>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <div class="mode-selector">
+                <button class="mode-btn active" data-mode="overview">OVERVIEW</button>
+                <button class="mode-btn" data-mode="query">QUERY</button>
+                <button class="mode-btn" data-mode="deep-dive">DEEP DIVE</button>
+            </div>
+
+            <div class="content-area">
+                <!-- Overview Mode -->
+                <div class="mode-content active" id="overview-mode">
+                    <div class="overview-grid" id="overview-content">
+                        <div class="loading">INITIALIZING SYSTEM...</div>
+                    </div>
+                </div>
+
+                <!-- Query Mode -->
+                <div class="mode-content" id="query-mode">
+                    <div class="query-interface">
+                        <div class="query-help">
+                            <h3>AVAILABLE QUERIES</h3>
+                            <div class="command-list">
+                                <span class="command">skills</span>
+                                <span class="command">experience</span>
+                                <span class="command">projects</span>
+                                <span class="command">education</span>
+                                <span class="command">contact</span>
+                                <span class="command">summary</span>
+                                <span class="command">help</span>
+                            </div>
+                        </div>
+                        <div class="query-input-container">
+                            <span class="prompt">></span>
+                            <input type="text" id="query-input" class="query-input" placeholder="Enter query..." autocomplete="off">
+                        </div>
+                        <div class="query-output" id="query-output">
+                            <div class="output-placeholder">Enter a query to begin analysis...</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Deep Dive Mode -->
+                <div class="mode-content" id="deep-dive-mode">
+                    <div class="deep-dive-container" id="deep-dive-content">
+                        <div class="loading">LOADING COMPREHENSIVE DATA...</div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <div class="footer-content">
+                <a href="#" id="pdf-link" class="pdf-link">DOWNLOAD PDF RESUME</a>
+                <span class="version">v1.0.0</span>
+            </div>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
